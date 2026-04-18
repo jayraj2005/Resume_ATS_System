@@ -1,0 +1,50 @@
+Job Title: Senior Data Scientist / ML Engineer
+
+Company: TechCorp Solutions Pvt. Ltd.
+Location: Bangalore, India (Hybrid)
+Experience: 4-7 Years
+
+About the Role:
+We are looking for an experienced Senior Data Scientist with strong machine learning and NLP expertise to join our AI team. The ideal candidate will design and deploy production-grade ML models, work cross-functionally with product and engineering teams, and contribute to our AI-driven platform.
+
+Key Responsibilities:
+- Design, build, and deploy machine learning models for NLP, recommendation systems, and predictive analytics
+- Work with large datasets using Python, Pandas, and Spark
+- Develop and maintain deep learning models using TensorFlow and PyTorch
+- Collaborate with data engineers to build scalable data pipelines
+- Conduct A/B testing and model evaluation, tracking performance metrics
+- Present findings and model results to stakeholders
+- Mentor junior data scientists and guide best practices
+
+Required Skills & Qualifications:
+- Bachelor's or Master's degree in Computer Science, Data Science, Mathematics, or related field
+- 4+ years of hands-on experience in data science or machine learning
+- Proficiency in Python (NumPy, Pandas, Scikit-learn, Matplotlib, Seaborn)
+- Strong experience with TensorFlow and/or PyTorch for deep learning
+- Experience with NLP techniques: BERT, transformers, text classification, named entity recognition
+- Familiarity with cloud platforms: AWS (SageMaker, S3, EC2) or GCP (Vertex AI)
+- Experience with Docker, Kubernetes for model deployment
+- Strong SQL skills and experience with databases (PostgreSQL, MongoDB)
+- Experience with MLflow or similar experiment tracking tools
+- Proficiency in Git and version control workflows
+
+Good to Have:
+- Experience with LLMs and prompt engineering
+- Knowledge of Kafka or data streaming
+- Experience with A/B testing frameworks
+- Published research papers or Kaggle competition experience
+- Knowledge of React or dashboarding tools (Tableau, Power BI)
+
+Soft Skills:
+- Excellent communication and presentation skills
+- Ability to translate complex technical concepts for non-technical stakeholders
+- Strong problem-solving and analytical thinking
+- Leadership and mentoring capabilities
+- Team player with cross-functional collaboration experience
+
+What We Offer:
+- Competitive salary and equity package
+- Flexible hybrid work model
+- Learning & development budget
+- Health insurance and wellness benefits
+- Opportunity to work on cutting-edge AI projects
